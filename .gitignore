@@ -1,0 +1,4 @@
+# Customer data and local tooling never go in this public repo
+*.csv
+*.xlsx
+tools/
